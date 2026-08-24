@@ -1,0 +1,29 @@
+# Developer Quickstart
+
+Welcome to the developer documentation for the Yonda platform.
+
+## Repository Architecture
+
+The Yonda platform is maintained as four modular repositories:
+
+1. **[`yonda-static`](https://github.com/drksci/yonda-static)**: Nextra 4 static docsite, marketing pages, and routing edge.
+2. **[`yonda-cms`](https://github.com/drksci/yonda-cms)**: Directus Headless Geo-CMS, schemas, and RBAC policies.
+3. **[`yonda-api`](https://github.com/drksci/yonda-api)**: Firebase Functions for geohashes, POI discovery, and AI synthesis.
+4. **[`yonda-app`](https://github.com/drksci/yonda-app)**: Flutter client with background geofence triggers and CarPlay integration.
+
+## Local Development Workflow
+
+### Prerequisites
+- Node.js 20+ (or Bun)
+- Docker & Docker Compose (for CMS & database)
+- Flutter SDK (for mobile app)
+
+### Running `yonda-static`
+```bash
+git clone https://github.com/drksci/yonda-static.git
+cd yonda-static
+npm install
+npm run dev
+```
+
+Visit `http://localhost:3000` to preview the static pages and documentation.

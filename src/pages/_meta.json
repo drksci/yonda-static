@@ -1,0 +1,31 @@
+{
+  "index": {
+    "title": "Overview",
+    "type": "page",
+    "theme": {
+      "layout": "raw"
+    }
+  },
+  "guide": {
+    "title": "Guide",
+    "type": "page"
+  },
+  "docs": {
+    "title": "Documentation",
+    "type": "page"
+  },
+  "about": {
+    "title": "About",
+    "type": "page"
+  },
+  "join": {
+    "title": "Join Community",
+    "type": "page"
+  },
+  "fm_link": {
+    "title": "yonda.fm ↗",
+    "type": "page",
+    "href": "https://yonda.fm",
+    "newWindow": true
+  }
+}

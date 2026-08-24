@@ -1,0 +1,71 @@
+import Link from 'next/link'
+
+<div className="relative isolate overflow-hidden min-h-[90vh] flex flex-col justify-center px-6 lg:px-8 bg-[#0d0e12] text-[#f1f5f9]">
+  <div className="absolute inset-0 -z-10 opacity-25 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(56,189,248,0.3),rgba(255,255,255,0))]" />
+  
+  <div className="mx-auto max-w-4xl py-12 sm:py-20 text-center">
+    <div className="mb-6 flex justify-center">
+      <div className="relative rounded-full px-3 py-1 text-xs font-mono leading-6 text-cyan-400 ring-1 ring-cyan-500/30 bg-cyan-950/40 backdrop-blur">
+        YONDA EXPERIMENTAL PLATFORM • v1.0.0
+      </div>
+    </div>
+
+    <h1 className="text-4xl font-extrabold tracking-tight sm:text-6xl text-white font-sans">
+      The Geospatial Wiki & <br />
+      <span className="bg-gradient-to-r from-cyan-400 via-teal-300 to-indigo-400 bg-clip-text text-transparent">
+        Invisible Passenger Audio Guide
+      </span>
+    </h1>
+
+    <p className="mt-6 text-lg leading-8 text-slate-300 max-w-2xl mx-auto">
+      Yonda transforms road trips and local exploration into a real-time, context-aware audio documentary. Weaving local history, indigenous lore, community stories, and curated trails seamlessly.
+    </p>
+
+    <div className="mt-10 flex items-center justify-center gap-x-6">
+      <Link
+        href="/guide"
+        className="rounded-lg bg-cyan-500 px-5 py-3 text-sm font-semibold text-black shadow-sm hover:bg-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400 transition"
+      >
+        Explore Guide
+      </Link>
+      <Link
+        href="/docs/developers"
+        className="text-sm font-semibold leading-6 text-slate-200 hover:text-cyan-400 transition"
+      >
+        Developer Docs <span aria-hidden="true">→</span>
+      </Link>
+    </div>
+
+    <div className="mt-16 grid grid-cols-1 gap-6 sm:grid-cols-3 text-left">
+      <div className="rounded-2xl border border-[#242836] bg-[#161922]/80 p-6 backdrop-blur">
+        <div className="flex items-center gap-2 mb-2 text-cyan-400 font-mono text-xs">
+          <span>01</span> • <span>AUDIO-LOOM ENGINE</span>
+        </div>
+        <h3 className="text-base font-semibold text-white">Dynamic Narration</h3>
+        <p className="mt-2 text-xs text-slate-400">
+          Synthesizes local trivia, speed-calibrated audio hooks, and background soundscapes using ElevenLabs and on-device TTS fallbacks.
+        </p>
+      </div>
+
+      <div className="rounded-2xl border border-[#242836] bg-[#161922]/80 p-6 backdrop-blur">
+        <div className="flex items-center gap-2 mb-2 text-teal-400 font-mono text-xs">
+          <span>02</span> • <span>MULTI-TENANT GEO-CMS</span>
+        </div>
+        <h3 className="text-base font-semibold text-white">Curator & Council Scopes</h3>
+        <p className="mt-2 text-xs text-slate-400">
+          Row-level security workflows partition local councils, cultural elders, and community contributors with approval stages.
+        </p>
+      </div>
+
+      <div className="rounded-2xl border border-[#242836] bg-[#161922]/80 p-6 backdrop-blur">
+        <div className="flex items-center gap-2 mb-2 text-indigo-400 font-mono text-xs">
+          <span>03</span> • <span>EDGE CACHING & CARPLAY</span>
+        </div>
+        <h3 className="text-base font-semibold text-white">Zero-Touch Mobile</h3>
+        <p className="mt-2 text-xs text-slate-400">
+          Preemptive bounding-box caching protects against remote signal drops with CarPlay and floating widget overlays.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0d0e12;
+  --bg-secondary: #161922;
+  --border-color: #242836;
+}
+
+body {
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  background-color: var(--bg-primary);
+  color: #f1f5f9;
+}
