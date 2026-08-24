@@ -9,7 +9,9 @@
     "prebuild": "node scripts/sync-docs.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "autopilot": "node scripts/autopilot.mjs",
+    "sync:docs": "node scripts/sync-docs.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

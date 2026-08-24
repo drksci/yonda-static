@@ -8,6 +8,11 @@ const rootDir = path.resolve(__dirname, '..')
 
 const syncMappings = [
   {
+    src: path.resolve(rootDir, 'docs/product'),
+    dest: path.resolve(rootDir, 'src/pages/docs/product'),
+    title: 'Product & Vision'
+  },
+  {
     src: path.resolve(rootDir, '../yonda-app/docs'),
     dest: path.resolve(rootDir, 'src/pages/docs/app'),
     title: 'Mobile App'
