@@ -1,6 +1,9 @@
 {
-  "developers": "Developers",
-  "ai": "AI & Audio Pipeline",
-  "platform": "Platform Architecture",
-  "api": "API Reference"
+  "developers": "Developer Quickstart",
+  "app": "Mobile App & CarPlay",
+  "cms": "Geo-CMS & PostGIS",
+  "api": "API & Cloud Functions",
+  "ai": "AI Narrative Engine",
+  "design": "HUD & Widget Design",
+  "platform": "Platform Architecture"
 }

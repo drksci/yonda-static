@@ -22,6 +22,16 @@
     "title": "Join Community",
     "type": "page"
   },
+  "privacy": {
+    "title": "Privacy",
+    "type": "page",
+    "display": "hidden"
+  },
+  "terms": {
+    "title": "Terms",
+    "type": "page",
+    "display": "hidden"
+  },
   "fm_link": {
     "title": "yonda.fm ↗",
     "type": "page",

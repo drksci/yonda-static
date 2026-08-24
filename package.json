@@ -4,7 +4,9 @@
   "private": true,
   "description": "Static portal, landing pages, and developer documentation for yonda.wiki and yonda.fm",
   "scripts": {
+    "predev": "node scripts/sync-docs.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/sync-docs.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"

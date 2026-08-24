@@ -24,13 +24,20 @@ const themeConfig = {
   docsRepositoryBase: 'https://github.com/drksci/yonda-static/tree/main',
   footer: {
     text: (
-      <span>
-        {new Date().getFullYear()} ©{' '}
-        <a href="https://yonda.wiki" target="_blank" rel="noreferrer" style={{ textDecoration: 'underline' }}>
-          Yonda Ecosystem
-        </a>{' '}
-        (yonda.wiki & yonda.fm). All rights reserved.
-      </span>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', fontSize: '0.85rem' }}>
+        <div>
+          {new Date().getFullYear()} ©{' '}
+          <a href="https://yonda.wiki" target="_blank" rel="noreferrer" style={{ textDecoration: 'underline' }}>
+            Yonda Ecosystem
+          </a>{' '}
+          (yonda.wiki & yonda.fm). Licensor: Blake Carter (drksci.com).
+        </div>
+        <div style={{ opacity: 0.7, fontSize: '0.75rem', display: 'flex', gap: '12px' }}>
+          <a href="/privacy" style={{ textDecoration: 'underline' }}>Privacy Policy</a>
+          <a href="/terms" style={{ textDecoration: 'underline' }}>Terms of Service</a>
+          <a href="https://github.com/drksci/yonda-static" target="_blank" rel="noreferrer" style={{ textDecoration: 'underline' }}>GitHub</a>
+        </div>
+      </div>
     ),
   },
   darkMode: true,
